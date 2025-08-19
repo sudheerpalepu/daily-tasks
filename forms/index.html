@@ -1,0 +1,211 @@
+
+
+<fieldset>
+    <legend><b>Applicant details</b></legend>
+
+<table width="100%">
+   <tr align = "center"> 
+    <form action = "/forms/submit.html" method = "get"> 
+   <td><label for= "first name">first name:</label>
+    <input type = "text" name = "first name" id = "first name"><br>
+    </td> 
+     <td><label for= "father's/guardian name">father's/guardian name:</label>
+    <input type = "text" name = "l1" id = "l1">
+    </td> 
+ </tr><br>
+ <tr align="center">
+    <td> <label for = "date"> date: </label> 
+        <input type = "date" name = "date" id = "date">
+    </td>
+    <td > 
+       <label for = "gender">gender: </label>
+       <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+    </td>
+    </tr>
+     <tr align="center">
+    <td> <label for = "age"> Age As on: </label> 
+        <input type = "number" name = "age" id = "age" placeholder="years"  style= "width:60px">
+        <input type = "number" name = "age" id = "age" placeholder="months" style= "width:60px">
+        <input type = "number" name = "age" id = "age" placeholder="days"  style= "width:60px">
+    </td>
+    <td> <label for = "Adhaar no"> Adhaar no: </label> 
+        <input type = "text" name = "aadhar" id = "adhaar">
+    </td>
+ </tr>
+ <tr align = "center">
+    <td><label for = "what's app"> what'sapp number:</label>
+    <input type = "text" name = "what's app" id = "what's app"></td>
+     <td> <label for = "email"> email: </label> 
+        <input type = "email" name = "email" id = "email">
+    </td> 
+ </tr>
+  <tr align = "center">
+    <td><label for = "what's app"> photo:</label>
+    <input type = "file" name = "photo" id = "photo">
+    </td>
+    </form>
+    </table>
+    </fieldset>
+    
+ <br>
+
+ <fieldset>
+     <legend><b>Residential Address</b></legend>
+<table width="100%">
+   <tr align = "center"> 
+    <form action = "/forms/submit.html" method = "get"> 
+   <td>Applicant adress:</td>
+    <td><textarea name = "adress"></textarea></td>
+     <td>District*</td>
+     <td>
+    <select name = "Distict" required>
+        <option>hydrebad</option>
+        <option>banglore</option>
+        <option>chennai</option>
+    </select>
+    </td> 
+ </tr>
+ <tr align="center">
+      <td>pincode*</td>
+     <td>
+    <select name = "pincode" required>
+        <option>hydrebad</option>
+        <option>banglore</option>
+        <option>chennai</option>
+    </select>
+    </td> 
+
+      <td>village*</td>
+     <td>
+    <select name = "village" required>
+        <option>hydrebad</option>
+        <option>banglore</option>
+        <option>chennai</option>
+    </select>
+    </td> 
+    </tr>
+    </form>
+    </table>
+ </fieldset>
+ <fieldset>
+     <legend><b>pass type details</b></legend>
+<table width="100%">
+    <tr align = "center"> 
+    <form action = "/forms/submit.html" method = "get"> 
+     <td>city*</td>
+     <td>
+    <select name = "pass type details" required>
+        <option>hydrebad</option>
+        <option>banglore</option>
+        <option>chennai</option>
+    </select>
+    </td> 
+ </tr>
+<tr align = "center"> 
+    <form action = "/forms/submit.html" method = "get"> 
+     <td>pass type*</td>
+     <td>
+    <select name = "pass type" required option selected>
+         <option>select</option>
+        <option>greater pass</option>
+        <option>ordinary pass</option>
+        <option>metro pass</option>
+    </select>
+    </td> 
+ </tr>
+ <tr align = "center"> 
+    <form action = "/forms/submit.html" method = "get"> 
+     <td>From place district*</td>
+     <td>
+    <select name = "From place district" required>
+        <option>hydrebad</option>
+        <option>banglore</option>
+        <option>chennai</option>
+    </select>
+    </td> 
+    <td>To place district*</td>
+     <td>
+    <select name = "TO Place district" required>
+        <option>hydrebad</option>
+    </select>
+    </td> 
+ </tr>
+ <tr align = "center"> 
+    <form action = "/forms/submit.html" method = "get"> 
+     <td>From place*</td>
+     <td>
+    <select name = "From place" required>
+        <option>kphb</option>
+        <option>medchal</option>
+        <option>warangal</option>
+    </select>
+    </td> 
+    <td>To place*</td>
+     <td>
+    <select name = "To place" required>
+         <option>select</option>
+        <option>jntu</option>
+        <option>ameerpat</option>
+        <option>other</option>
+    </select>
+    </td> 
+ </tr>
+ <tr align = "center"> 
+    <form action = "/forms/submit.html" method = "get"> 
+     <td>Route via *</td>
+     <td>
+    <select name = "route" required select selected>
+        <option>select</option>
+    </select>
+    </td> 
+ </tr>
+</table>
+</fieldset>
+  <fieldset>
+     <legend><b>mode of payment & pass collection</b></legend>
+<table width="100%">
+    <tr align = "center"> 
+    <form action = "/forms/submit.html" method = "get"> 
+     <td>payment mode</td>
+     <td>
+    <select name = "mode of payment" required>
+        <option>select payment mode</option>
+        <option>payment at counter</option>
+    </select>
+    </td> 
+ </tr>
+  <tr align = "center"> 
+    <form action = "/forms/submit.html" method = "get"> 
+     <td>pass delivery mode*</td>
+     <td>
+    <select name = "pass delivery mode" required>
+        <option>select pass delivery mode</option>
+        <option>at counter</option>
+      
+    </select>
+    </td> 
+ </tr>
+  <tr align = "center"> 
+    <form action = "/forms/submit.html" method = "get"> 
+     <td>center at which
+        you want to collect 
+        pass*</td>
+     <td>
+    <select name = "center at which
+        you want to collect 
+        pass" required>
+        <option>select</option>
+        <option>hydrebad</option>
+        <option>ameerpet</option>
+        <option>jntu</option>
+    </select>
+    </td> 
+ </tr>
+ 
+ 
+ 
+ 
+ 
